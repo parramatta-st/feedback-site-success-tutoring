@@ -135,4 +135,7 @@ html.dark .small, html.dark .kicker{color:var(--muted)}
 
 html.dark select option{background:#0b0b0c;color:var(--text)}
 
+.kicker { color: var(--text) !important; }
+html.dark .kicker { color: var(--text) !important; }
+
 .brand, .brand h1, .brand .kicker { color: var(--text); }
